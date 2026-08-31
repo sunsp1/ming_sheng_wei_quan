@@ -1,0 +1,31 @@
+# ================= Python / venv =================
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ================= Django 后端 =================
+backend/.env
+backend/db.sqlite3
+backend/static/
+backend/media/
+backend/logs/
+backend/chroma_data/
+backend/celerybeat-schedule*
+backend/scripts/*.log
+
+# ================= 前端 =================
+frontend/node_modules/
+frontend/dist/
+
+# ================= 本地工具（Redis 便携版及数据） =================
+tools/
+
+# ================= IDE / 系统 =================
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store

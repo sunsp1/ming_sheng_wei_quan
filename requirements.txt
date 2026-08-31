@@ -1,0 +1,41 @@
+# ================= Django 核心 =================
+Django>=5.2,<6.0
+djangorestframework>=3.15
+django-cors-headers>=4.4
+django-environ>=0.11
+django-filter>=24.2
+djangorestframework-simplejwt>=5.3
+
+# ================= 数据库 / 缓存 =================
+mysqlclient>=2.2
+redis>=5.0
+django-redis>=5.4
+
+# ================= 异步任务 Celery =================
+celery>=5.4
+
+# ================= LangChain 生态 =================
+langchain>=0.3
+langchain-community>=0.3
+langchain-openai>=0.2
+langchain-chroma>=0.2
+langchain-text-splitters>=0.3
+langchain-huggingface>=0.1
+
+# ================= 向量库 ChromaDB =================
+chromadb>=0.5
+
+# ================= 本地 Embedding（中文向量） =================
+# 注意：会连带安装 torch，体积较大（约 2GB）；若后续改用云端 Embedding API 可移除
+sentence-transformers>=3.0
+
+# ================= 文档解析（后续 RAG 用，可先注释） =================
+# pypdf>=5.0
+# python-docx>=1.1
+
+# ================= 工具 =================
+python-dotenv>=1.0
+
+# ================= 爬虫 =================
+requests>=2.31
+beautifulsoup4>=4.12
